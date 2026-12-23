@@ -9,16 +9,24 @@ i'm pretty good at magic the gathering, i mostly play commander but i like moder
 
 i like the trilogy of ender's game books after the first one, some of my other favorate books incude elemental by tim james and cloud atlas
 
-the yellow submarine movie was the peak of cinema, pove me wrong
+the yellow submarine movie was the peak of cinema, prove me wrong
+
+some of my favorite TV shows are kino's journey (2003), the amazing world of gumball, one punch man, and Rick and Morty 
 
 i'd consider myself good for a casual player in RoA1 (clairen main) and i'd say i'm above average at Yomi Hustle (COWBOY FOREVER YEHAWW)
 
 i'm pretty average at most other games i play, but my FPS skills are, uhh, lets say "in need of improvement"
+
+OG of sulfur (i've been playing since a month after EA launch)
 
 i'm ok at computer stuff, nothing crazy, i know a bit of javascript and HTML and can use sometimes use the CMD prompt
 
 I have a macbook and a lenovo legion go (i also have a flipper zero)
 
 i love to go hiking or camping, espesially backpacking
+
+my some of my favorite music artists are pavement, weezer, AJJ, the strokes, R.E.M., tally hall, modest mouse, and built to spill
+
+my favorite albums are brighten the corners by pavement, the bible 2 by AJJ, in a areoplane over the sea by neutral milk hotel, is this it by the strokes, and hawaii: part ii by miracle musical
 
 i'm #3 ranked on two of the catagories on prideflagquiz.com so uh thats pretty cool i guess
