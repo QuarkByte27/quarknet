@@ -7,7 +7,9 @@ i like math and science (more specifically chemistry and physics, but i also thi
 
 i'm pretty good at magic the gathering, i mostly play commander but i like modern and legacy as well (i play a monoblack combo/midrange deck)
 
-i like the trilogy of ender's game books after the first one, some of my other favorate books incude elemental by tim james and cloud atlas
+i like the trilogy of ender's game books after the first one, other books i like incude elemental by tim james and cloud atlas
+
+i also love to read wikipedia, i just like to down rabbit holes and learn about random things
 
 the yellow submarine movie was the peak of cinema, prove me wrong
 
@@ -17,7 +19,7 @@ i'd consider myself good for a casual player in RoA1 (clairen main) and i'd say 
 
 i'm pretty average at most other games i play, but my FPS skills are, uhh, lets say "in need of improvement"
 
-OG of sulfur (i've been playing since a month after EA launch)
+my some of my otherfavorite video games are the finals, hollow knight, RORR, straftat, UFO 50, rain world, caves of qud, elden ring and sulfur (i've been playing since a month after EA launch)
 
 i'm ok at computer stuff, nothing crazy, i know a bit of javascript and HTML and can use sometimes use the CMD prompt
 
