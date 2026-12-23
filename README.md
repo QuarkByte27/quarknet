@@ -31,4 +31,6 @@ my some of my favorite music artists are pavement, weezer, AJJ, the strokes, R.E
 
 my favorite albums are brighten the corners by pavement, the bible 2 by AJJ, in a areoplane over the sea by neutral milk hotel, is this it by the strokes, and hawaii: part ii by miracle musical
 
+i can also kinda play the bass guitar
+
 i'm #3 ranked on two of the catagories on prideflagsquiz.com so uh thats pretty cool i guess
