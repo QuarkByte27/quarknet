@@ -19,7 +19,7 @@ i'd consider myself good for a casual player in RoA1 (clairen main) and i'd say 
 
 i'm pretty average at most other games i play, but my FPS skills are, uhh, lets say "in need of improvement"
 
-my some of my otherfavorite video games are the finals, hollow knight, RORR, straftat, UFO 50, rain world, caves of qud, elden ring and sulfur (i've been playing since a month after EA launch)
+my some of my otherfavorite video games are the finals, hollow knight, RORR, straftat, UFO 50, rain world, caves of qud, elden ring, crimson desert, and sulfur (i've been playing since a month after EA launch)
 
 i'm ok at computer stuff, nothing crazy, i know a bit of javascript and HTML and can use sometimes use the CMD prompt
 
