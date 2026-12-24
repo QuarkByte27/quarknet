@@ -5,7 +5,7 @@ for now i guess this is just a about me page, so
 
 i like math and science (more specifically chemistry and physics, but i also think biology is pretty cool)
 
-i'm pretty good at magic the gathering, i mostly play commander but i like modern and legacy as well (i play a monoblack combo/midrange deck)
+i'm pretty good at magic the gathering, i mostly play commander but i like modern and legacy as well (i play a monoblack combo deck)
 
 i like the trilogy of ender's game books after the first one, other books i like incude elemental by tim james and cloud atlas
 
