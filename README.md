@@ -21,7 +21,7 @@ i'm pretty average at most other games i play, but my FPS skills are, uhh, lets 
 
 my some of my otherfavorite video games are the finals, hollow knight, RORR, straftat, UFO 50, rain world, caves of qud, elden ring, crimson desert, and sulfur (i've been playing since a month after EA launch)
 
-i'm ok at computer stuff, nothing crazy, i know a bit of javascript and HTML and can use sometimes use the CMD prompt
+i'm ok at computer stuff, nothing crazy, i know a bit of javascript and HTML and can sometimes use the CMD prompt
 
 I have a macbook and a lenovo legion go (i also have a flipper zero)
 
