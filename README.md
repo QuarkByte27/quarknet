@@ -13,15 +13,15 @@ i also love to read wikipedia, i just like to down rabbit holes and learn about 
 
 the yellow submarine movie was the peak of cinema, prove me wrong
 
-some of my favorite TV shows are kino's journey (2003), the amazing world of gumball, one punch man, and Rick and Morty 
+some of my favorite TV shows are kino's journey (2003), one punch man, and Rick and Morty 
 
 i'd consider myself good for a casual player in RoA1 (clairen main) and i'd say i'm above average at Yomi Hustle (COWBOY FOREVER YEHAWW)
 
 i'm pretty average at most other games i play, but my FPS skills are, uhh, lets say "in need of improvement"
 
-my some of my otherfavorite video games are the finals, hollow knight, RORR, straftat, UFO 50, rain world, caves of qud, elden ring, crimson desert, and sulfur (i've been playing since a month after EA launch)
+my some of my other favorite video games are the finals, hollow knight, RORR, straftat, UFO 50, rain world, caves of qud, elden ring, crimson desert, and sulfur (i've been playing since a month after EA launch)
 
-i'm ok at computer stuff, nothing crazy, i know a bit of javascript and HTML and can sometimes use the CMD prompt
+i'm ok at computer stuff, nothing crazy, i know a bit of javascript and HTML and can sorta use the CMD prompt
 
 I have a macbook and a lenovo legion go (i also have a flipper zero)
 
